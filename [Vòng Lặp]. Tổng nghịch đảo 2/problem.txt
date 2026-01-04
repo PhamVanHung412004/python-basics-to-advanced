@@ -1,0 +1,12 @@
+Tính tổng : S(n) = 1/2 + 1/4 + 1/6 + 1/8 +…….+ 1/(2n)
+Đầu vào
+Số nguyên dương n
+Giới hạn
+1≤n≤10^6
+Đầu ra
+Kết quả S(n) lấy độ chính xác 5 số sau dấu phẩy.
+Ví dụ :
+Input 01
+993856
+Output 01
+7.19328

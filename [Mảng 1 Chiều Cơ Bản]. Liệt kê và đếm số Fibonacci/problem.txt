@@ -1,0 +1,15 @@
+Cho mảng số nguyên A[] gồm N phần tử, hãy liệt kê các số trong mảng là số Fibonacci.
+Đầu vào
+Dòng đầu tiên là số nguyên dương N
+Dòng thứ 2 gồm N số nguyên viết cách nhau một vài khoảng trắng
+Giới hạn
+1<=N<=10^6
+0<=A[i]<=8.10^18
+Đầu ra
+In ra các số là số Fibonacci trong dãy theo thứ tự xuất hiện. Nếu trong mảng không tồn tại số Fibonacci nào thì in ra "NONE".
+Ví dụ :
+Input 01
+6
+1597 25358 7318 5878 0 2634
+Output 01
+1597 0

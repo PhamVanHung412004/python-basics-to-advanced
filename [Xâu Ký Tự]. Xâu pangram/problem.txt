@@ -1,0 +1,13 @@
+Xâu pangram là xâu có chứa đầy đủ các kí tự từ A tới Z không phân biệt chữ hoa hay thường.
+Nhập vào xâu S và kiểm tra xem xâu S có phải là xâu pangram hay không?
+Đầu vào
+Xâu kí tự S chỉ bao gồm các kí tự in hoa hoặc in thường.
+Giới hạn
+1≤len(S)≤100000
+Đầu ra
+In ra YES nếu S là xâu pangram, ngược lại in NO.
+Ví dụ :
+Input 01
+abcdefghijklmnopqrstuvwxyZ
+Output 01
+YES

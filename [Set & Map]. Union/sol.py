@@ -1,0 +1,5 @@
+n,m=map(int,input().split())
+a=set(map(int,input().split()))
+b=set(map(int,input().split()))
+a=list(map(str,(a | b)))
+print(' '.join(a[::-1]))

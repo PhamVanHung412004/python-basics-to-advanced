@@ -1,0 +1,14 @@
+Đếm số lượng ước và liệt kê các ước theo thứ tự tăng dần của số nguyên dương N
+Gợi ý : Duyệt vòng lặp từ 1 tới N lượt thứ nhất để đếm ước, lượt thứ 2 để liệt kê ước
+Đầu vào
+Số nguyên dương N
+Giới hạn
+1≤N≤10^6
+Đầu ra
+Kết quả của bài toán
+Ví dụ :
+Input 01
+28
+Output 01
+6
+1 2 4 7 14 28

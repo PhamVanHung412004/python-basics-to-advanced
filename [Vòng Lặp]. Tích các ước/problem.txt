@@ -1,0 +1,12 @@
+Tính tích các ước của số tự nhiên N
+Đầu vào
+Số nguyên dương N
+Giới hạn
+1≤N≤1000
+Đầu ra
+Tích các ước số của N
+Ví dụ :
+Input 01
+10
+Output 01
+100

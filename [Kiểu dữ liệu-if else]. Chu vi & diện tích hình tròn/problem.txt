@@ -1,0 +1,12 @@
+Cho bán kính R của hình tròn. Yêu cầu tính chu vi và diện tích của hình tròn đó. Lấy PI = 3.14
+Đầu vào
+1 dòng chứa bán kính R là số nguyên dương.
+Ràng buộc
+1≤R≤1000
+Đầu ra
+In ra chu vi và diện tích trên 1 dòng, kết quả lấy độ chính xác 4 số sau dấu phẩy.
+Ví dụ
+Input 01
+10
+Output 01
+62.8000 314.0000

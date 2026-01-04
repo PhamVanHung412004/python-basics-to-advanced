@@ -1,0 +1,12 @@
+Tính tổng ước của 1 số nguyên dương N
+Đầu vào
+Dòng duy nhất chứa số nguyên dương N
+Giới hạn
+1≤N≤10^12.
+Đầu ra
+Tổng ước số của N
+Ví dụ :
+Input 01
+100
+Output 01
+217

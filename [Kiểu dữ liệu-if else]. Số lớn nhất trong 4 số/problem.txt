@@ -1,0 +1,12 @@
+Cho 4 số nguyên a, b, c, d. Hãy tìm số lớn nhất và nhỏ nhất trong 4 số này.
+Đầu vào
+4 số a, b, c, d viết trên 1 dòng và cách nhau một dấu cách.
+Giới hạn
+1<=a,b,c,d<=10^18
+Đầu ra
+In ra số lớn nhất và nhỏ nhất.
+Ví dụ :
+Input 01
+546 272 839 508
+Output 01
+839 272

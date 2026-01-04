@@ -1,0 +1,13 @@
+Tính tổng ước của số nguyên dương N. Độ phức tạp mong đợi O(sqrt(N))
+Hướng dẫn : Tổng ước tối ưu
+Đầu vào
+Số nguyên dương N
+Giới hạn
+1≤N≤10^10.
+Đầu ra
+Tổng ước của N
+Ví dụ :
+Input 01
+28
+Output 01
+56

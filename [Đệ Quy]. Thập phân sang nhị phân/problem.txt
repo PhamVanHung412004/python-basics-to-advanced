@@ -1,0 +1,16 @@
+Cho một số nguyên không âm N, hãy in ra dạng biểu diễn nhị phân của số N.
+Đầu vào
+Số nguyên không âm N
+Giới hạn
+0≤n≤10^18
+Đầu ra
+Biểu diễn nhị phân của số nguyên N.
+Ví dụ :
+Input 01
+0
+Output 01
+0
+Input 02
+7
+Output 02
+111

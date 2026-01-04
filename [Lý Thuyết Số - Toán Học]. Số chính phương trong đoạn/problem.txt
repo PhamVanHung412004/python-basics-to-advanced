@@ -1,0 +1,13 @@
+In ra các số chính phương trong đoạn từ a tới b.
+Gợi ý : Số chính phương có dạng i^2 => a <= i^2 <= b => √a <= i <= √b => Bạn chỉ cần duyệt từ √a tới √b và in ra bình phương của số i, khi đó sẽ không bị quá thời gian.
+Đầu vào
+2 số nguyên dương a, b
+Giới hạn
+1≤a≤b≤10^12
+Đầu ra
+In ra các số chính phương trong đoạn giữa 2 số a, b trên một dòng. Các số cách nhau một khoảng trắng.
+Ví dụ :
+Input 01
+10 20
+Output 01
+16

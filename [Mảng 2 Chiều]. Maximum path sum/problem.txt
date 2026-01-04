@@ -1,0 +1,17 @@
+Cho ma trận A các số nguyên có N hàng và M cột. Tìm đường đi từ ở [1, 1] tới ô [N, M] sao cho tổng các số trên đường đi là lớn nhất có thể, biết rằng ở mỗi bước chỉ có thể đi từ ô hiện tại xuống ô phía dưới hoặc đi sang phải.
+Ví dụ đường đi có tổng lớn nhất ở ma trận bên dưới được tô màu xanh :
+Đầu vào
+Dòng đầu tiên N và M. N dòng tiếp theo mỗi dòng gồm M phần tử.
+Giới hạn
+1≤N,M≤100
+1≤A[i][j]≤10^9
+Đầu ra
+In ra đường đi có tổng lớn nhất.
+Ví dụ :
+Input 01
+3 3
+1 2 2
+3 10 2
+5 7 2
+Output 01
+23

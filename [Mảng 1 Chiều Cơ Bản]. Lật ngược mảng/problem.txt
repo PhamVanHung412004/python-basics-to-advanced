@@ -1,0 +1,15 @@
+Cho mảng số nguyên A[] gồm N phần tử, hãy lật ngược mảng A[] và in ra kết quả
+Đầu vào
+Dòng đầu tiên là số nguyên dương N
+Dòng thứ 2 gồm N số nguyên viết cách nhau một vài khoảng trắng
+Giới hạn
+1<=N<=1000
+-10^3<=A[i]<=10^3
+Đầu ra
+In ra mảng sau khi đã đảo ngược các phần tử
+Ví dụ :
+Input 01
+5
+1 2 3 4 5
+Output 01
+5 4 3 2 1

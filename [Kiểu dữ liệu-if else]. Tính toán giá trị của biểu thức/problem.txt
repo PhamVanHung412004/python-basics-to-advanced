@@ -1,0 +1,12 @@
+Cho biểu thức A(x) = x^3 + 3x^2 + x + 1 Với giá trị của x được nhập từ bàn phím, tính và in ra giá trị của biểu thức trên
+Đầu vào
+Số nguyên x
+Ràng buộc
+-10^5≤x≤10^5
+Đầu ra
+In ra kết quả cùa biểu thức
+Ví dụ
+Input 01
+2
+Output 01
+23

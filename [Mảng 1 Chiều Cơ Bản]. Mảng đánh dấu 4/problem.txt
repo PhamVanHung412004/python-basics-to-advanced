@@ -1,0 +1,21 @@
+Cho mảng số nguyên A[] gồm N phần tử, hãy tìm giá trị có số lần xuất hiện nhiều nhất trong mảng, nếu có nhiều giá trị có cùng số lần xuất hiện thì lấy số có giá trị nhỏ nhất
+Tham khảo thêm lý thuyết mảng đánh dấu : [C++]. Mảng Đánh Dấu
+Đầu vào
+Dòng đầu tiên là số nguyên dương N
+Dòng thứ 2 gồm N số nguyên viết cách nhau một vài khoảng trắng
+Giới hạn
+1<=N<=1000
+0<=A[i]<=10^6
+Đầu ra
+In ra giá trị có số lần xuất hiện nhiều nhất kèm theo tần suất của nó
+Ví dụ :
+Input 01
+5
+9 4 0 4 5
+Output 01
+4 2
+Input 02
+5
+1 2 3 4 5
+Output 02
+1 1

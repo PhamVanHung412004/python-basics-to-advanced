@@ -1,0 +1,16 @@
+Cho một xâu kí tự S chỉ bao gồm các chữ cái in thường, hãy tìm xâu con liên tiếp chứa các kí tự giống nhau dài nhất, nếu có nhiều xâu con thỏa mãn thì chọn xâu con có thứ tự từ điển lớn nhất.
+Đầu vào
+Một dòng duy nhất chứa xâu S.
+Giới hạn
+1≤len(S)≤100000
+Đầu ra
+In ra xâu con tìm được.
+Ví dụ :
+Input 01
+zzaabc
+Output 01
+zz
+Input 02
+zzaabcccccc
+Output 02
+cccccc

@@ -1,0 +1,17 @@
+Nhiệm vụ của bạn là in ra N số Fibonacci đầu tiên, một số đầu tiên trong dãy Fibonacci là 1, 1, 2, 3, 5, 8....
+Đầu vào
+Dòng duy nhất chứa số nguyên dương N
+Giới hạn
+1<=N<=92
+Đầu ra
+In ra N số Fibonacci đầu tiên, mỗi số trên 1 dòng
+Ví dụ :
+Input 01
+6
+Output 01
+1
+1
+2
+3
+5
+8

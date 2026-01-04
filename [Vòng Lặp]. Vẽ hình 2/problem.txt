@@ -1,0 +1,40 @@
+Nhập N là một số nguyên không quá 100. In ra các hình tương ứng, mỗi hình cách nhau một dòng trống.
+Đầu vào
+Số nguyên dương N
+Giới hạn
+1≤N≤100
+Đầu ra
+In ra hình sao theo mẫu
+Ví dụ :
+Input 01
+5
+Output 01
+*
+**
+***
+****
+*****
+
+*****
+****
+***
+**
+*
+
+    *
+   **
+  ***
+ ****
+*****
+
+*****
+ ****
+  ***
+   **
+    *
+
+*
+**
+* *
+*  *
+*****

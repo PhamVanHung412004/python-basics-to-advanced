@@ -1,0 +1,12 @@
+Công thức chuyển đơn vị đo nhiệt độ từ C sang F như sau: F = (C * 9 / 5) + 32. Viết chương trình C cho phép nhập vào nhiệt độ đo theo độ C là số nguyên dương không quá 10^6, thực hiện chuyển sang đơn vị đo độ F và in ra màn hình. In ra kết quả với 2 chữ số sau dấu phẩy thập phân
+Đầu vào
+Nhiệt độ ở độ C là một số nguyên không âm.
+Ràng buộc
+0≤C≤10^6
+Đầu ra
+Kết quả đổi từ độ C sang độ F
+Ví dụ
+Input 01
+24
+Output 01
+75.20

@@ -1,0 +1,16 @@
+Nhập vào n, đếm số lượng chữ số của n và in ra kết quả.
+Đầu vào
+Số nguyên không âm n
+Giới hạn
+0≤n≤10^18
+Đầu ra
+Số lượng chữ số của n
+Ví dụ :
+Input 01
+12345
+Output 01
+5
+Input 02
+0
+Output 02
+1

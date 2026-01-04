@@ -1,0 +1,12 @@
+Cho cấp số cộng có n phần tử, cho biết phần tử đầu tiên trong dãy là u1 và công sai d. Hãy tính tổng các phần tử của cấp số cộng này.
+Đầu vào
+1 dòng chưa 3 số n, u1 và d.
+Giới hạn
+2<=n<=10000; 1<=u1,d<=10^6;
+Đầu ra
+In ra tổng của cấp số cộng
+Ví dụ :
+Input 01
+3646 662 114
+Output 01
+759924842

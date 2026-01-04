@@ -1,0 +1,12 @@
+Cho số nguyên dương N, bạn hãy tính tổng : S(N) = 1/0! + 1/1! + 1/2! + 1/3! +... + 1/(N - 1)!. Trong đó ! là kí hiệu của giai thừa
+Đầu vào
+Dòng duy nhất chứa số nguyên dương N
+Giới hạn
+2<=N<=15
+Đầu ra
+In ra kết quả lấy độ chính xác 4 số đằng sau dấu thập phân
+Ví dụ :
+Input 01
+4
+Output 01
+2.6667

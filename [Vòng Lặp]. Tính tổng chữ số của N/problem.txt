@@ -1,0 +1,12 @@
+Nhập vào n, tính tổng các chữ số của n, và in ra kết quả
+Đầu vào
+Số nguyên không âm n
+Giới hạn
+0≤n≤10^18
+Đầu ra
+Tổng chữ số của n
+Ví dụ :
+Input 01
+12341
+Output 01
+11

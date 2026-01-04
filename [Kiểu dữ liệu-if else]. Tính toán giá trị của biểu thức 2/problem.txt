@@ -1,0 +1,12 @@
+Yêu cầu: Cho ba số nguyên a , b và c, hãy tính S = a(b+c)+b(a+c).
+Đầu vào
+3 số a, b, c trên 1 dòng.
+Ràng buộc
+-10^8≤a,b,c≤10^8
+Đầu ra
+In ra giá trị của biểu thức.
+Ví dụ
+Input 01
+1 2 3
+Output 01
+13

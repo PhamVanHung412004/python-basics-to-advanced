@@ -1,0 +1,12 @@
+Cho một số thực a, hãy tìm số nguyên gần a nhất. Trong trường hợp phần thực của a = 0.5 thì làm tròn lên
+Đầu vào
+Số thực a
+Giới hạn
+0<=a<=10^6
+Đầu ra
+Số nguyên gần với a nhất
+Ví dụ :
+Input 01
+15.2
+Output 01
+15

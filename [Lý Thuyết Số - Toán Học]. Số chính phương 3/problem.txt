@@ -1,0 +1,12 @@
+Đếm số lượng các số chính phương trong đoạn từ a tới b
+Đầu vào
+2 số nguyên dương a, b
+Giới hạn
+1≤a≤b≤10^18
+Đầu ra
+Số lượng số chính phương trong đoạn [a, b]
+Ví dụ :
+Input 01
+1 50
+Output 01
+7

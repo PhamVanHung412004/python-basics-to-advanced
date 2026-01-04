@@ -1,0 +1,12 @@
+Nhập vào n nguyên dương không quá 10^6, tính và in tổng sau ra màn hình S =2+4+6+8+.....+2*n
+Đầu vào
+Số nguyên dương n
+Giới hạn
+1≤n≤10^6
+Đầu ra
+Kết quả của bài toán
+Ví dụ :
+Input 01
+4
+Output 01
+20

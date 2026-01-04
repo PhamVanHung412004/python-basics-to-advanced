@@ -1,0 +1,18 @@
+Tìm ước số nguyên tố lớn nhất của một số nguyên dương.
+Gợi ý : Đáp án chính là thừa số nguyên tố cuối cùng
+Đầu vào
+Dòng đầu tiên là số lượng test case T
+T dòng tiếp theo mỗi dòng là một số nguyên dương N
+Giới hạn
+1≤T≤500
+2≤N≤10000000
+Đầu ra
+Ước số nguyên tố lớn nhất của N in ra mỗi test case trên 1 dòng
+Ví dụ :
+Input 01
+2
+10
+17
+Output 01
+5
+17

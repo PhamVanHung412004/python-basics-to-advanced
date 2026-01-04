@@ -1,0 +1,16 @@
+Nhiệm vụ của bạn ở bài tập này rất đơn giản, bạn hãy nhập vào 1 số nguyên x và in ra 3 dòng :
+Dòng 1 là số x bạn vừa nhập từ bàn phím
+Dòng 2 in ra dòng chữ "Hello World !"
+Dòng 3 in ra "28tech C++ programming !"
+Đầu vào
+1 dòng duy nhất chứa số nguyên x
+Giới hạn
+1<=x<=10^9
+Đầu ra
+In ra 3 dòng theo yêu cầu
+Sample Input 01
+5
+Sample Output 01
+5
+Hello World !
+28tech C++ programming !

@@ -1,0 +1,14 @@
+Xây dựng ma trận xoắn ốc cấp N
+Đầu vào
+Số nguyên dương N là cấp của ma trận xoáy ốc cần xây dựng.
+Giới hạn
+1≤N≤100
+Đầu ra
+In ra ma trận xoáy ốc.
+Ví dụ :
+Input 01
+3
+Output 01
+1 2 3 
+8 9 4 
+7 6 5

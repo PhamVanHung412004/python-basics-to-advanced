@@ -1,0 +1,12 @@
+Nhập vào giá trị của n không quá 10^6, tính tổng các số nguyên dương không vượt quá n chia hết cho 3.
+Đầu vào
+Số nguyên dương n
+Giới hạn
+1≤n≤10^6
+Đầu ra
+In ra kết quả cùa biểu thức
+Ví dụ :
+Input 01
+10
+Output 01
+18

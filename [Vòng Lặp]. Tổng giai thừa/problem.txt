@@ -1,0 +1,12 @@
+Tính tổng S(n) = 1 + 1.2 + 1.2.3 + 1.2.3.4 + ... + 1.2.3....n
+Đầu vào
+Số nguyên dương n
+Giới hạn
+1<=n<=12
+Đầu ra
+In ra kết quả của S(n)
+Ví dụ :
+Input 01
+5
+Output 01
+153
